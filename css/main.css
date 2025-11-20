@@ -1,0 +1,201 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Space Mono", monospace;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px 10px;
+}
+
+body.active {
+  background-color: black;
+  color: white;
+}
+body {
+  background-color: #f6f8ff;
+}
+
+nav {
+  margin-bottom: 10px;
+}
+
+nav .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 30px;
+  background: transparent;
+  border: none;
+}
+
+nav .container .logo h1 {
+  font-family: monospace;
+}
+body.active nav .container .btn button {
+  color: white;
+}
+nav .container .btn button {
+  padding: 4px 10px;
+  background: transparent;
+  border: none;
+  color: #697c9a;
+  font-family: cursive;
+}
+
+.hero .container {
+  width: 100%;
+}
+
+body.active .hero .container form {
+  background-color: #1e2a47;
+}
+.hero .container form {
+  padding: 8px 4px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  border-radius: 5px;
+  background-color: white;
+  gap: 5px;
+  justify-content: space-between;
+}
+body.active .hero .container form input {
+  background: transparent;
+  color: white;
+}
+
+.hero .container form input {
+  width: 90%;
+  font-size: 17px;
+  outline: none;
+  border: none;
+}
+body.active .hero .container form input::placeholder {
+  color: white;
+}
+.hero .container form input::placeholder {
+  color: #4b6a9b;
+}
+
+.hero .container form .icon i {
+  color: #0079ff;
+  margin: 0px 10px;
+}
+
+.hero .container form button {
+  padding: 6px 10px;
+  background-color: #0079ff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+body.active .sectionTwo .container {
+  background-color: #1e2a47;
+}
+.sectionTwo .container {
+  width: 100%;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 10px;
+  padding: 10px;
+  background-color: white;
+  box-shadow: 1px 1px 1px 1.4px rgba(128, 128, 128, 0.152);
+  border-radius: 6px;
+}
+
+.sectionTwo .container .images {
+  width: 20%;
+}
+
+.sectionTwo .container .images img {
+  width: 90%;
+  border-radius: 50%;
+  margin-top: 40px;
+}
+
+.sectionTwo .container .row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  gap: 10px;
+  width: 100%;
+  padding: 0px 30px;
+}
+
+.sectionTwo .container .info {
+  margin: 30px;
+}
+
+.sectionTwo .container .row .profile h2 {
+  margin-bottom: 6px;
+}
+body.active .sectionTwo .container .row .profile p {
+  color: #ffffff;
+}
+.sectionTwo .container .row .profile h4 {
+  margin-bottom: 6px;
+  color: #0079ff;
+}
+
+
+.sectionTwo .container .row .profile{
+  width: 100%;
+}
+.sectionTwo .container .row .profile p {
+  margin-bottom: 6px;
+  color: #4b6a9b;
+}
+
+.sectionTwo .container .row .date {
+  width: 100%;
+}
+
+body.active .sectionTwo .container .row .date h3 {
+  color: #ffffff;
+}
+.sectionTwo .container .row .date h3 {
+  color: #697c9a;
+  width: 100%;
+  padding: 0px 50px;
+  font-size: 20px;
+}
+body.active .sectionTwo .container .accaunt {
+  background-color: #141d2f;
+  color: white;
+}
+
+.sectionTwo .container .accaunt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  background-color: #f6f8ff;
+  text-align: center;
+  padding: 10px 10px;
+  border-radius: 6px;
+}
+body.active .sectionTwo .container .accaunt .Followers h2 {
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+body.active .sectionTwo .container .locationLink {
+  color: white;
+}
+
+.sectionTwo .container .locationLink {
+  width: 70%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+  color: #4b6a9b;
+}
